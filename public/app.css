@@ -559,6 +559,8 @@ main {
 }
 
 .active > .icon:has(path[d^="M21 12a9"]) {
+  transform-box: fill-box;
+  transform-origin: center;
   animation: turn 1.6s linear infinite;
 }
 
