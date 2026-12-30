@@ -1,5 +1,8 @@
 {
   "name": "@doesrest/proof",
+  "publishConfig": {
+    "access": "public"
+  },
   "version": "0.1.0",
   "description": "Check what AI agents claim against your own sources",
   "license": "MIT",
