@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "proof",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": { "directory": "public" },
+  "d1_databases": [{ "binding": "DB", "database_name": "proof", "database_id": "local", "migrations_dir": "migrations" }],
+  "queues": {
+    "producers": [{ "binding": "WORK", "queue": "proof-work" }],
+    "consumers": [{ "queue": "proof-work", "max_batch_size": 10, "max_batch_timeout": 1, "max_concurrency": 5 }]
+  },
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": { "APP_URL": "http://localhost:8787" }
+}
