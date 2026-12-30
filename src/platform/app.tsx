@@ -33,7 +33,7 @@ function answerProblem(c: Ctx, status: ContentfulStatusCode, message: string, fi
   return c.html(
     <Page title="Something’s off" shell="plain">
       <Empty title={message}>
-        <a class="button quiet" href="/">Go to the start</a>
+        <a class="button quiet" href={product.navigation[0]!.href}>Go to the start</a>
       </Empty>
     </Page>,
     status,

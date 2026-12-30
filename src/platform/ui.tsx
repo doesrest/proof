@@ -15,8 +15,8 @@ export const Icon = ({ name, size = 18 }: { name: IconName; size?: number }) => 
   <svg class="icon" width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">{raw(ICONS[name])}</svg>
 );
 
-export const Wordmark = () => (
-  <a class="wordmark" href="/">
+export const Wordmark = ({ href = "/" }: { href?: string }) => (
+  <a class="wordmark" href={href}>
     <img src="/wordmark.svg" alt={product.name} height="24" />
   </a>
 );
@@ -59,7 +59,7 @@ const SignOut = () => (
 
 const Sidebar = ({ path, waiting, frame }: { path: string; waiting: number; frame?: Frame }) => (
   <aside class="sidebar">
-    <Wordmark />
+    <Wordmark href={product.navigation[0]!.href} />
     {waiting > 0 && (
       <a class="waiting-link" href={product.waitingAt} aria-label={`${waiting} waiting for you`}>
         <Icon name={product.navigation.find(({ href }) => href === product.waitingAt)!.icon} size={20} />
