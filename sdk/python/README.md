@@ -4,7 +4,7 @@ Check a text against your sources before it goes out. It needs Python 3.10 and n
 
 ```python
 import os
-from proof_client import Proof
+from doesrest_proof import Proof
 
 proof = Proof(os.environ["PROOF_KEY"], url="http://localhost:3000")
 check = proof.checks.run("The Pro plan costs $25. You can cancel within 30 days.")

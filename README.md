@@ -83,7 +83,7 @@ Keep `APP_SECRET` safe. If it changes, everyone has to sign in again.
 Create a key under Settings, then:
 
 ```ts
-import { Proof } from "proof-client";
+import { Proof } from "@doesrest/proof";
 
 const proof = new Proof({ key: process.env.PROOF_KEY!, url: "http://localhost:3000" });
 const check = await proof.checks.run({ text: "The Pro plan costs $25. You can cancel within 30 days." });

@@ -3,7 +3,7 @@
 Check a text against your sources before it goes out. It has no dependencies and runs in Node, browsers and Workers.
 
 ```ts
-import { Proof } from "proof-client";
+import { Proof } from "@doesrest/proof";
 
 const proof = new Proof({ key: process.env.PROOF_KEY!, url: "http://localhost:3000" });
 const check = await proof.checks.run({ text: "The Pro plan costs $25. You can cancel within 30 days." });

@@ -37,7 +37,7 @@ test("the TypeScript SDK adds a source and checks a text", async () => {
 
 test("the Python SDK does the same", async () => {
   const stdout = await python(`
-from proof_client import Proof, ProofError
+from doesrest_proof import Proof, ProofError
 proof = Proof("${app.key}", url="${app.url}")
 source = proof.sources.add(name="Prices", text="Pro costs $25 a month.")
 check = proof.checks.run("Pro costs $25", sources=[source["id"]])
