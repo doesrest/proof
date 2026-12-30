@@ -42,6 +42,7 @@ export const Page = ({ title, shell = "app", path = "", waiting = 0, frame, chil
       <a class="skip" href="#content">Skip to content</a>
       {shell === "app" && <Sidebar path={path} waiting={waiting} frame={frame} />}
       <main id="content">{children}</main>
+      {frame?.welcome}
       <div class="toasts" role="status" aria-live="polite" />
     </body>
   </html>

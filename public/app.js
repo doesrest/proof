@@ -115,10 +115,6 @@ document.addEventListener("click", async (event) => {
     input.dispatchEvent(new Event("input", { bubbles: true }));
     input.focus();
   }
-  if (button.dataset.fill) {
-    for (const [name, value] of Object.entries(JSON.parse(button.dataset.fill))) form.elements[name].value = value;
-    form.elements.model.focus();
-  }
 });
 
 document.addEventListener("input", ({ target }) => {

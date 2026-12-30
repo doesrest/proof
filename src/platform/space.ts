@@ -17,6 +17,7 @@ export interface News {
 export interface Frame {
   links: NavItem[];
   footer: Child;
+  welcome?: Child;
 }
 
 export interface Services {

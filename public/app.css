@@ -859,6 +859,116 @@ textarea:focus {
   background: var(--line);
 }
 
+.chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.5rem;
+  padding: 0.25rem 1rem;
+  border-radius: 1.25rem;
+  background: var(--wash);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.chip:hover {
+  background: var(--line);
+}
+
+.chip:has(:checked) {
+  background: var(--ink);
+  color: #fff;
+}
+
+.chip:has(:focus-visible) {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.chip input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.combobox {
+  position: relative;
+  display: grid;
+  gap: 0.375rem;
+}
+
+.combobox input:read-only {
+  background: var(--wash);
+  color: var(--muted);
+}
+
+.combobox.ready input {
+  padding-right: 2.75rem;
+  background: var(--card) url("/chevron.svg") no-repeat right 1rem center / 1rem;
+}
+
+.combobox.loading input {
+  animation: breathe 1s ease-in-out infinite alternate;
+}
+
+@keyframes breathe {
+  to {
+    opacity: 0.55;
+  }
+}
+
+.combobox ul {
+  position: absolute;
+  z-index: 6;
+  top: calc(100% + 0.375rem);
+  right: 0;
+  left: 0;
+  max-height: 19rem;
+  margin: 0;
+  padding: 0.375rem;
+  border-radius: 1rem;
+  background: var(--card);
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.08), 0 1rem 2.5rem rgb(0 0 0 / 0.14);
+  list-style: none;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.combobox li {
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.625rem;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.combobox li:hover,
+.combobox li[aria-selected="true"] {
+  background: var(--wash);
+}
+
+.combobox li small {
+  display: block;
+}
+
+.combobox .none {
+  background: none;
+  color: var(--muted);
+  cursor: default;
+}
+
+.combobox small {
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.combobox small:empty {
+  display: none;
+}
+
 .hello {
   display: grid;
   gap: 1.5rem;
