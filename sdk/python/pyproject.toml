@@ -8,6 +8,10 @@ authors = [{ name = "Mossmont Developers", email = "developers@mossmont.com" }]
 readme = "README.md"
 requires-python = ">=3.10"
 
+[project.urls]
+Homepage = "https://proof.does.rest"
+Source = "https://github.com/doesrest/proof"
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"

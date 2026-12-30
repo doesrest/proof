@@ -4,6 +4,12 @@
   "description": "Check what AI agents claim against your own sources",
   "license": "MIT",
   "author": "Mossmont Developers <developers@mossmont.com>",
+  "homepage": "https://proof.does.rest",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/doesrest/proof.git",
+    "directory": "sdk/typescript"
+  },
   "type": "module",
   "exports": {
     ".": {

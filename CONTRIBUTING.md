@@ -10,7 +10,7 @@ Thank you for helping. Small, focused changes are the easiest to review.
 
 ## Set up
 
-You need Node 22.13 or newer.
+You need Node 22.19 or newer.
 
 ```sh
 npm ci
